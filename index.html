@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Banking Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header -->
+ <header>
+
+    <img src="https://i.postimg.cc/G2RxYKZ6/bbi.jpg" alt="Bihari Bank of India Logo" class="logo">
+
+    <h1>Bihari Bank of India</h1>
+
+    <p>Simple Banking Dashboard</p>
+
+</header>
+
+    <!-- Profile Section -->
+    <section class="profile">
+
+        <div class="profile-info">
+            <h2>Welcome, Tushar</h2>
+            <p><strong>Account Number:</strong> 1234567890</p>
+            <p><strong>Account Type:</strong> Savings</p>
+            <p><strong>IFSC:</strong> MYBK0001234</p>
+        </div>
+
+    </section>
+
+    <!-- Balance Card -->
+    <section class="balance">
+
+        <h3>Available Balance</h3>
+
+        <h1 id="balance">₹50,000</h1>
+
+    </section>
+
+    <!-- Banking Options -->
+    <section class="actions">
+
+        <!-- Deposit -->
+
+        <div class="card">
+
+            <h2>Deposit Money</h2>
+
+            <input
+                type="number"
+                id="depositAmount"
+                placeholder="Enter Deposit Amount">
+
+            <button id="depositBtn">
+                Deposit
+            </button>
+
+        </div>
+
+        <!-- Withdraw -->
+
+        <div class="card">
+
+            <h2>Withdraw Money</h2>
+
+            <input
+                type="number"
+                id="withdrawAmount"
+                placeholder="Enter Withdraw Amount">
+
+            <button id="withdrawBtn">
+                Withdraw
+            </button>
+
+        </div>
+
+        <!-- Transfer -->
+
+        <div class="card">
+
+            <h2>Transfer Money</h2>
+
+            <input
+                type="text"
+                id="receiverName"
+                placeholder="Receiver Name">
+
+            <input
+                type="number"
+                id="transferAmount"
+                placeholder="Enter Amount">
+
+            <button id="transferBtn">
+                Transfer
+            </button>
+
+        </div>
+
+    </section>
+
+    <!-- Transaction History -->
+
+    <section class="history">
+
+        <h2>Transaction History</h2>
+
+        <table>
+
+            <thead>
+
+                <tr>
+
+                    <th>Date</th>
+
+                    <th>Transaction</th>
+
+                    <th>Amount</th>
+
+                    <th>Status</th>
+
+                </tr>
+
+            </thead>
+
+            <tbody id="history">
+
+                <tr>
+
+                    <td>Today</td>
+
+                    <td>Opening Balance</td>
+
+                    <td>₹50,000</td>
+
+                    <td>Success</td>
+
+                </tr>
+
+            </tbody>
+
+        </table>
+
+    </section>
+
+    <!-- Footer -->
+
+    <footer>
+
+        <p>© 2026 My Bank | All Rights Reserved</p>
+
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

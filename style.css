@@ -1,0 +1,239 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:#eef3f8;
+    color:#333;
+}
+
+/* ================= HEADER ================= */
+
+header{
+    background:linear-gradient(135deg,#003366,#00509d);
+    color:white;
+    text-align:center;
+    padding:25px;
+    box-shadow:0 4px 15px rgba(0,0,0,0.2);
+}
+
+.logo{
+    width:100px;
+    height:100px;
+    border-radius:10%;
+    background:white;
+    padding:5px;
+    margin-bottom:15px;
+    border:3px solid white;
+    box-shadow:0 0 15px rgba(255,255,255,0.3);
+}
+
+header h1{
+    font-size:34px;
+    margin-bottom:5px;
+}
+
+header p{
+    font-size:17px;
+    opacity:0.9;
+}
+
+/* ================= PROFILE ================= */
+
+.profile{
+    width:90%;
+    max-width:1100px;
+    margin:30px auto;
+}
+
+.profile-info{
+    background:white;
+    padding:25px;
+    border-radius:15px;
+    box-shadow:0 8px 20px rgba(0,0,0,0.08);
+}
+
+.profile-info h2{
+    color:#003366;
+    margin-bottom:15px;
+}
+
+.profile-info p{
+    margin:10px 0;
+    font-size:16px;
+}
+
+/* ================= BALANCE ================= */
+
+.balance{
+    width:90%;
+    max-width:1100px;
+    margin:auto;
+    background:linear-gradient(135deg,#00b894,#009879);
+    color:white;
+    border-radius:15px;
+    padding:30px;
+    text-align:center;
+    box-shadow:0 8px 20px rgba(0,0,0,0.1);
+}
+
+.balance h3{
+    font-size:22px;
+    margin-bottom:10px;
+}
+
+.balance h1{
+    font-size:48px;
+    font-weight:bold;
+}
+
+/* ================= ACTION CARDS ================= */
+
+.actions{
+    width:90%;
+    max-width:1100px;
+    margin:35px auto;
+    display:flex;
+    justify-content:space-between;
+    gap:20px;
+    flex-wrap:wrap;
+}
+
+.card{
+    flex:1;
+    min-width:300px;
+    background:white;
+    border-radius:15px;
+    padding:25px;
+    box-shadow:0 8px 20px rgba(0,0,0,0.08);
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:translateY(-5px);
+}
+
+.card h2{
+    color:#003366;
+    text-align:center;
+    margin-bottom:20px;
+}
+
+.card input{
+    width:100%;
+    padding:12px;
+    margin:10px 0;
+    border:1px solid #ccc;
+    border-radius:8px;
+    font-size:15px;
+    outline:none;
+}
+
+.card input:focus{
+    border:1px solid #00509d;
+}
+
+.card button{
+    width:100%;
+    padding:12px;
+    margin-top:10px;
+    border:none;
+    border-radius:8px;
+    background:#00509d;
+    color:white;
+    font-size:16px;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.card button:hover{
+    background:#003366;
+}
+
+/* ================= HISTORY ================= */
+
+.history{
+    width:90%;
+    max-width:1100px;
+    margin:35px auto;
+    background:white;
+    padding:25px;
+    border-radius:15px;
+    box-shadow:0 8px 20px rgba(0,0,0,0.08);
+}
+
+.history h2{
+    color:#003366;
+    margin-bottom:20px;
+}
+
+table{
+    width:100%;
+    border-collapse:collapse;
+}
+
+table th{
+    background:#00509d;
+    color:white;
+    padding:15px;
+}
+
+table td{
+    padding:15px;
+    text-align:center;
+    border-bottom:1px solid #ddd;
+}
+
+table tr:nth-child(even){
+    background:#f8f8f8;
+}
+
+table tr:hover{
+    background:#eaf3ff;
+}
+
+/* ================= FOOTER ================= */
+
+footer{
+    margin-top:40px;
+    background:#003366;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+/* ================= RESPONSIVE ================= */
+
+@media(max-width:900px){
+
+.actions{
+    flex-direction:column;
+}
+
+.card{
+    width:100%;
+}
+
+.balance h1{
+    font-size:38px;
+}
+
+header h1{
+    font-size:28px;
+}
+
+.logo{
+    width:80px;
+    height:80px;
+}
+
+table{
+    font-size:14px;
+}
+
+}
